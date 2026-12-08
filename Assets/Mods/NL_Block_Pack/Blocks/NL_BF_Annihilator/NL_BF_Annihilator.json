@@ -1,0 +1,2037 @@
+{
+	"NuterraBlock": {
+		"Name": "BF SUPER-WEAPON \"Annihilator\"",
+		"Recipe": "50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 51, 51, 51, 51, 51, 51, 51, 51, 51, 51, 62, 62, 62, 62, 62, 62, 62, 62, 62, 62, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64",
+		"GamePrefabReference": "VEN_MGun_Medium_121",
+		"ReferenceOffset": {
+			"x": 0,
+			"y": 0,
+			"z": 0
+		},
+		"BlockExtents": {
+			"x": 1,
+			"y": 1,
+			"z": 8
+		},
+		"APs": [
+			// Bottom
+			{
+				"x": 0,
+				"y": -0.5,
+				"z": 0
+			},
+			{
+				"x": 0,
+				"y": -0.5,
+				"z": 1
+			},
+			{
+				"x": 0,
+				"y": -0.5,
+				"z": 2
+			},
+			// Back
+			{
+				"x": 0,
+				"y": 0,
+				"z": -0.5
+			}
+		],
+		"SubObjects": [
+			{
+				"SubOverrideName": "m_Venture_Oozee_121_Base",
+				"MeshName": "NL_BF_ANNIHILATOR",
+				"MeshMaterialName": "BF_Main",
+				"MakeBoxCollider": false,
+				"DestroySubReferenceRenderer": true,
+				"DestroyExistingColliders": true,
+				"SubPosition": {
+					"x": 0,
+					"y": 0,
+					"z": 0
+				},
+				"SubRotation": {
+					"x": 0,
+					"y": 0,
+					"z": 0
+				},
+				"SubScale": {
+					"x": 1,
+					"y": 1,
+					"z": 1
+				}
+			},
+			{
+				"SubOverrideName": "m_Venture_Oozee_121_Barrel_1",
+				"MeshName": "NL_BF_ANNIHILATOR_MUZZLE",
+				"MeshMaterialName": "BF_Main",
+				"MakeBoxCollider": false,
+				"DestroySubReferenceRenderer": true,
+				"DestroyExistingColliders": true,
+				"SubPosition": {
+					"x": 0,
+					"y": 0,
+					"z": 6
+				},
+				"SubRotation": {
+					"x": 0,
+					"y": 0,
+					"z": 0
+				},
+				"SubScale": {
+					"x": 1,
+					"y": 1,
+					"z": 1
+				}
+			},
+			{
+				"SubOverrideName": "m_HE_Block_111",
+				"DestroyExistingRenderer": true,
+				"MakeBoxCollider": true
+			},
+			// {
+			// 	"SubOverrideName": "ChargeParticlesOffset/p_ChargeParticles"
+			// },
+			{
+				"SubOverrideName": "m_BF_MotionEngine_Linear_112_SpinningPart",
+				"MeshName": "NL_BF_ANNIHILATOR_SPINDLE",
+				"MeshMaterialName": "BF_Main",
+				"MakeBoxCollider": false,
+				"DestroySubReferenceRenderer": true,
+				"DestroyExistingColliders": true,
+				"SubPosition": {
+					"x": 0,
+					"y": 0,
+					"z": 0
+				},
+				"SubRotation": {
+					"x": 0,
+					"y": 0,
+					"z": 0
+				},
+				"SubScale": {
+					"x": 1,
+					"y": 1,
+					"z": 1
+				}
+			}
+		],
+		"JSONBLOCK": {
+			"Reference|BF_MotionEngine_Linear_112/_Spindle": {
+				"UnityEngine.Transform": {
+					"localEulerAngles": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"localPosition": {
+						"x": 0,
+						"y": 0,
+						"z": 4
+					},
+					"localScale": {
+						"x": 1,
+						"y": 1,
+						"z": 1 // 0.5 for BF_MotionEngine_Linear
+					}
+				},
+				"GameObject|m_BF_MotionEngine_Linear_112_SpinningPart": {},
+				"Spinner": {
+					"m_Speed": 10,
+					"m_SpinUpTime": 6
+				},
+				"GameObject|__ChargeParticles": {
+					"UnityEngine.Transform": {
+						"localEulerAngles": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"localPosition": {
+							"x": 0,
+							"y": 0,
+							"z": 2.25 // 4.5 for BF_MotionEngine_Linear
+						},
+						"localScale": {
+							"x": 1,
+							"y": 1,
+							"z": 1
+						}
+					},
+					"UnityEngine.ParticleSystemRenderer": {
+						"renderMode": 0, // 0 : Billboard, 1 : Stretch, 2 : HorizontalBillboard, 3 : VerticalBillboard, 4 : Mesh, 5 : None
+						"cameraVelocityScale": 0, // Same as 'Camera Scale' in Inspector UI
+						"velocityScale": 1, // Same as 'Speed Scale' in Inspector UI
+						"lengthScale": 2,
+						"normalDirection": 1,
+						"material": "Default-Particle",
+						"trailMaterial": "Default-Particle",
+						"sortMode": 0, // 0 : None, 1 : Distance, 2 : OldestInFront, 3 : YoungestInFront, 4 : Depth, 5 : DistanceReverse, 6 : DepthReverse
+						"sortingFudge": 0,
+						"minParticleSize": 0,
+						"maxParticleSize": 0.5,
+						"alignment": "View", // 0 : View, 1 : World, 2 : Local, 3 : Facing, 4 : Velocity
+						"allowRoll": true,
+						"pivot": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"shadowBias": 0
+					},
+					"UnityEngine.ParticleSystem": {
+						"main": {
+							"duration": 1,
+							"startLifetime": {
+								"mode": 0,
+								"constant": 1
+							},
+							"startSpeed": {
+								"mode": 0,
+								"constant": 1
+							},
+							"startSize": {
+								"mode": 0,
+								"constant": 0.08
+							},
+							"startRotation": {
+								"mode": 0,
+								"constant": 0
+							},
+							"startColor": {
+								"mode": 0,
+								"color": {
+									"r": 0,
+									"g": 0.9,
+									"b": 1,
+									"a": 1
+								}
+							},
+							"simulationSpace": 0, // 0 : Local, 1 : World,
+							"simulationSpeed": 1,
+							// "playOnAwake": false,
+							"maxParticles": 300
+						},
+						"emission": {
+							"enabled": true,
+							"rateOverTime": {
+								"mode": "Constant",
+								"constant": 20
+							},
+							"rateOverDistance": {
+								"mode": "Constant",
+								"constant": 0
+							}
+						},
+						"shape": {
+							"enabled": true,
+							"shapeType": "Cone",
+							"angle": 5,
+							"radius": 0.4,
+							"radiusThickness": 1,
+							"arc": 360,
+							"arcMode": "Random", // Random, Loop, PingPong, BurstSpread
+							"arcSpread": 0,
+							// "length": 2,
+							"position": {
+								"x": 0,
+								"y": 0,
+								"z": 1.35
+							},
+							"rotation": {
+								"x": 0,
+								"y": 0,
+								"z": 0
+							},
+							"scale": {
+								"x": 1,
+								"y": 1,
+								"z": 1
+							},
+							"alignToDirection": false,
+							"randomDirectionAmount": 0,
+							"sphericalDirectionAmount": 0,
+							"randomPositionAmount": 0
+						},
+						"velocityOverLifetime": {
+							"enabled": true,
+							"x": { // Linear X
+								"mode": 0,
+								"constant": 0
+							},
+							"y": { // Linear Y
+								"mode": 0,
+								"constant": 0
+							},
+							"z": { // Linear Z
+								"mode": 0,
+								"constant": 0
+							},
+							"space": 0,
+							"orbitalX": {
+								"mode": 0,
+								"constant": 0
+							},
+							"orbitalY": {
+								"mode": 0,
+								"constant": 0
+							},
+							"orbitalZ": {
+								"mode": 0,
+								"constant": 0
+							},
+							"orbitalOffsetX": {
+								"mode": 0,
+								"constant": 0
+							},
+							"orbitalOffsetY": {
+								"mode": 0,
+								"constant": 0
+							},
+							"orbitalOffsetZ": {
+								"mode": 0,
+								"constant": 0
+							},
+							"radial": {
+								"mode": 0,
+								"constant": 0
+							},
+							"speedModifier": {
+								"mode": 0,
+								"constant": -1
+							}
+						},
+						"sizeOverLifetime": {
+							"enabled": true,
+							"separateAxes": false,
+							"z": {
+								"mode": 1,
+								"curve": {
+									"keys": [
+										{
+											"time": 0,
+											"value": 0
+										},
+										{
+											"time": 0.45,
+											"value": 0.45
+										},
+										{
+											"time": 0.55,
+											"value": 1
+										},
+										{
+											"time": 0.65,
+											"value": 0
+										},
+										{
+											"time": 0.75,
+											"value": 1
+										},
+										{
+											"time": 0.85,
+											"value": 0
+										},
+										{
+											"time": 1,
+											"value": 1
+										}
+									]
+								}
+							}
+						}
+					}
+				}
+			},
+			// "GameObject|p_ChargeParticlesOffset": {
+			// 	"UnityEngine.Transform": {
+			// 		"localEulerAngles": {
+			// 			"x": 0,
+			// 			"y": 0,
+			// 			"z": 0
+			// 		},
+			// 		"localPosition": {
+			// 			"x": 0,
+			// 			"y": 0,
+			// 			"z": 0
+			// 		},
+			// 		"localScale": {
+			// 			"x": 1,
+			// 			"y": 1,
+			// 			"z": 1
+			// 		}
+			// 	},
+			// 	"GameObject|p_ChargeParticles": {
+			// 		"UnityEngine.Transform": {
+			// 			"localEulerAngles": {
+			// 				"x": 0,
+			// 				"y": 0,
+			// 				"z": 0
+			// 			},
+			// 			"localPosition": {
+			// 				"x": 0,
+			// 				"y": 0,
+			// 				"z": 7
+			// 			},
+			// 			"localScale": {
+			// 				"x": 1,
+			// 				"y": 1,
+			// 				"z": 1
+			// 			}
+			// 		},
+			// 		// "UnityEngine.MeshRenderer": {
+			// 		// 	"material": {
+			// 		// 		"shader": "Legacy Shaders/Particles/Alpha Blended Premultiply",
+			// 		// 		"shaderKeywords": [
+			// 		// 			"_ALBEDO",
+			// 		// 			"_EMISSION",
+			// 		// 			"_NORMALMAP"
+			// 		// 		],
+			// 		// 		"mainTexture": "Default-Particle",
+			// 		// 		"globalIlluminationFlags": 1
+			// 		// 	}
+			// 		// },
+			// 		"UnityEngine.ParticleSystemRenderer": {
+			// 			"renderMode": 0, // 0 : Billboard, 1 : Stretch, 2 : HorizontalBillboard, 3 : VerticalBillboard, 4 : Mesh, 5 : None
+			// 			"normalDirection": 1,
+			// 			"material": "Default-Particle",
+			// 			"trailMaterial": "Default-Particle",
+			// 			"sortMode": 0, // 0 : None, 1 : Distance, 2 : OldestInFront, 3 : YoungestInFront, 4 : Depth, 5 : DistanceReverse, 6 : DepthReverse
+			// 			"sortingFudge": 0,
+			// 			"minParticleSize": 0,
+			// 			"maxParticleSize": 0.5,
+			// 			"alignment": "View", // 0 : View, 1 : World, 2 : Local, 3 : Facing, 4 : Velocity
+			// 			"allowRoll": true,
+			// 			"pivot": {
+			// 				"x": 0,
+			// 				"y": 0,
+			// 				"z": 0
+			// 			},
+			// 			"shadowBias": 0
+			// 		},
+			// 		"UnityEngine.ParticleSystem": {
+			// 			"main": {
+			// 				"duration": 1,
+			// 				"startLifetime": {
+			// 					"mode": 0,
+			// 					"constant": 2
+			// 				},
+			// 				"startSpeed": {
+			// 					"mode": 0,
+			// 					"constant": 1
+			// 				},
+			// 				"startSize": {
+			// 					"mode": 0,
+			// 					"constant": 1
+			// 				},
+			// 				"startRotation": {
+			// 					"mode": 0,
+			// 					"constant": 0
+			// 				},
+			// 				"startColor": {
+			// 					"mode": 0,
+			// 					"color": {
+			// 						"r": 1,
+			// 						"g": 1,
+			// 						"b": 1,
+			// 						"a": 0.85
+			// 					}
+			// 				},
+			// 				"simulationSpace": 1, // 0 : Local, 1 : World,
+			// 				"playOnAwake": false,
+			// 				"maxParticles": 100
+			// 			},
+			// 			"emission": {
+			// 				"enabled": true,
+			// 				"rateOverTime": {
+			// 					"mode": "Constant",
+			// 					"constant": 30
+			// 				}
+			// 			},
+			// 			"shape": {
+			// 				"enabled": true,
+			// 				"shapeType": "ConeVolume",
+			// 				"angle": 25,
+			// 				"radius": 0.5,
+			// 				"radiusThickness": 1,
+			// 				"arc": 360,
+			// 				"arcMode": "Random", // Random, Loop, PingPong, BurstSpread
+			// 				"arcSpread": 0,
+			// 				"length": 1,
+			// 				"position": {
+			// 					"x": 0,
+			// 					"y": 0,
+			// 					"z": 1
+			// 				},
+			// 				"rotation": {
+			// 					"x": 0,
+			// 					"y": 0,
+			// 					"z": 0
+			// 				},
+			// 				"scale": {
+			// 					"x": 1,
+			// 					"y": 1,
+			// 					"z": 1
+			// 				},
+			// 				"alignToDirection": false,
+			// 				"randomDirectionAmount": 0,
+			// 				"sphericalDirectionAmount": 0,
+			// 				"randomPositionAmount": 0
+			// 			},
+			// 			"velocityOverLifetime": {
+			// 				"enabled": true,
+			// 				"x": { // Linear X
+			// 					"mode": 0,
+			// 					"constant": 0
+			// 				},
+			// 				"y": { // Linear Y
+			// 					"mode": 0,
+			// 					"constant": 0
+			// 				},
+			// 				"z": { // Linear Z
+			// 					"mode": 0,
+			// 					"constant": 0
+			// 				},
+			// 				"space": 1,
+			// 				"orbitalX": {
+			// 					"mode": 0,
+			// 					"constant": 0
+			// 				},
+			// 				"orbitalY": {
+			// 					"mode": 0,
+			// 					"constant": 0
+			// 				},
+			// 				"orbitalZ": {
+			// 					"mode": 0,
+			// 					"constant": 0
+			// 				},
+			// 				"orbitalOffsetX": {
+			// 					"mode": 0,
+			// 					"constant": 0
+			// 				},
+			// 				"orbitalOffsetY": {
+			// 					"mode": 0,
+			// 					"constant": 0
+			// 				},
+			// 				"orbitalOffsetZ": {
+			// 					"mode": 0,
+			// 					"constant": 0
+			// 				},
+			// 				"radial": {
+			// 					"mode": 0,
+			// 					"constant": 0
+			// 				},
+			// 				"speedModifier": {
+			// 					"mode": 0,
+			// 					"constant": -1
+			// 				}
+			// 			},
+			// 			"sizeOverLifetime": {
+			// 				"enabled": true,
+			// 				"separateAxes": false,
+			// 				"z": {
+			// 					"mode": 1,
+			// 					"curve": {
+			// 						"keys": [
+			// 							{
+			// 								"time": 0,
+			// 								"value": 0
+			// 							},
+			// 							{
+			// 								"time": 1,
+			// 								"value": 1
+			// 							}
+			// 						]
+			// 					}
+			// 				}
+			// 			}
+			// 		}
+			// 	}
+			// },
+			"GameObject|_gimbalBase": {
+				"UnityEngine.Transform": {
+					"localEulerAngles": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"localPosition": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"localScale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					}
+				},
+				"GimbalAimer": null,
+				"GameObject|_gimbalElev": {
+					"UnityEngine.Transform": {
+						"localEulerAngles": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"localPosition": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"localScale": {
+							"x": 1,
+							"y": 1,
+							"z": 1
+						}
+					},
+					"GimbalAimer": null,
+					"GameObject|_barrel1": {
+						"UnityEngine.Transform": {
+							"localEulerAngles": {
+								"x": 0,
+								"y": 0,
+								"z": 0
+							},
+							"localPosition": {
+								"x": 0,
+								"y": 0,
+								"z": 0
+							},
+							"localScale": {
+								"x": 1,
+								"y": 1,
+								"z": 1
+							}
+						},
+						"GameObject|_recoiler": {
+							"GameObject|m_Venture_Oozee_121_Barrel_1": {
+								"UnityEngine.Transform": {
+									"localEulerAngles": {
+										"x": 0,
+										"y": 0,
+										"z": 0
+									},
+									"localPosition": {
+										"x": 0,
+										"y": 0,
+										"z": 0
+									},
+									"localScale": {
+										"x": 1,
+										"y": 1,
+										"z": 1
+									}
+								}
+							}
+						},
+						"GameObject|_smoke": {
+							"UnityEngine.ParticleSystem": {
+								"maxParticles": 0
+							}
+						},
+						"CannonBarrel": {
+							// "recoiler": null,
+							"m_FireSpinner": "/_Spindle/Spinner."
+						}
+					},
+					"GameObject|_barrel2": null,
+					"GameObject|_barrel3": null,
+					"GameObject|_barrel4": null
+				}
+			},
+			"Reference|HE_Block_111/m_HE_Block_111": {
+				"UnityEngine.Transform": {
+					"localEulerAngles": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"localPosition": {
+						"x": 0,
+						"y": 0,
+						"z": 3.5
+					},
+					"localScale": {
+						"x": 1,
+						"y": 1,
+						"z": 8
+					}
+				}
+			},
+			"Damageable": {
+				"m_DamageableType": 0,
+				"m_AoEDamageBlockPercent": 0.1
+			},
+			"ModuleDamage": {
+				"m_DamageDetachFragility": 0
+			},
+			"ModuleWeapon": {
+				"m_ShotCooldown": 174,
+				"m_FireSFXType": "GSORepuslor",
+				"m_RotateSpeed": 0
+			},
+			"Reference|HE_CruiseMissile_121/ModuleWeaponGun.": {
+				"m_ShotCooldown": 174,
+				"m_CooldownVariancePct": 0,
+				"m_BurstShotCount": 0,
+				"m_BurstCooldown": 0,
+				"m_ResetBurstOnInterrupt": false,
+				"m_FiringData": null
+			},
+			"Reference|GSO_Cannon_Turret_111/FireData.": {
+				"m_MuzzleVelocity": 600,
+				"m_BulletSprayVariance": 0,
+				"m_BulletSpin": 0,
+				"m_KickbackStrength": 1,
+				"m_BulletCasingPrefab": null,
+				"Instantiate|m_BulletPrefab": {
+					"UnityEngine.Transform": {
+						"localEulerAngles": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"localPosition": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"localScale": {
+							"x": 1,
+							"y": 1,
+							"z": 1
+						}
+					},
+					"UnityEngine.Rigidbody": {
+						"useGravity": false,
+						"centerOfMass": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					},
+					"UnityEngine.MeshRenderer": null,
+					"UnityEngine.CapsuleCollider": {
+						"radius": 0.15,
+						"center": {
+							"x": 0,
+							"y": 0,
+							"z": 5
+						},
+						"height": 10,
+						"direction": 2
+					},
+					"UnityEngine.TrailRenderer": {
+						"material": {
+							"shader": "Legacy Shaders/Particles/Alpha Blended Premultiply",
+							"mainTexture": "NL_TEX_BEAM_BLUE_BLACK_64x64_ALBEDO.png",
+							"shaderKeywords": [
+								"_ALBEDO",
+								"_EMISSION",
+								"_NORMALMAP"
+							],
+							"mainTextureOffset": {
+								"x": 0,
+								"y": 0
+							},
+							"mainTextureScale": {
+								"x": 1,
+								"y": 1
+							},
+							"globalIlluminationFlags": 1,
+							"color": {
+								// "r": 0.9,
+								// "g": 0.9,
+								// "b": 1,
+								// "a": 0.75
+								"r": 0.3,
+								"g": 0.3,
+								"b": 1,
+								"a": 0.5
+							}
+						},
+						"receiveShadows": false,
+						"shadowCastingMode": "Off",
+						"rendererPriority": 1,
+						"realtimeLightmapIndex": -1,
+						"generateLightingData": false,
+						"time": 0.96,
+						"startWidth": 3,
+						"endWidth": 3,
+						"widthMultiplier": 1,
+						"autodestruct": false,
+						"emitting": true,
+						"numCornerVertices": 2,
+						"numCapVertices": 8,
+						"minVertexDistance": 0.5,
+						"startColor": {
+							"r": 1,
+							"g": 1,
+							"b": 1,
+							"a": 1
+						},
+						"endColor": {
+							"r": 1,
+							"g": 1,
+							"b": 1,
+							"a": 0
+						},
+						"shadowBias": 0,
+						"textureMode": 0,
+						"alignment": 0
+					},
+					"SmokeTrail": null,
+					"UnityEngine.LineRenderer": null,
+					"WeaponRound": {
+						"m_DamageType": "Energy",
+						"m_Damage": 20000
+					},
+					"GameObject|_glow": {
+						"UnityEngine.Light": {
+							"cookieSize": 4,
+							"spotAngle": 360,
+							"color": {
+								"r": 1,
+								"g": 0.05,
+								"b": 1,
+								"a": 1
+							},
+							"colorTemperature": 6570,
+							"intensity": 4,
+							"bounceIntensity": 1,
+							"shadowCustomResolution": -1,
+							"shadowBias": 0.5,
+							"shadowNormalBias": 1,
+							"shadowNearPlane": 0.2,
+							"renderMode": "Auto",
+							"type": "point", // Auto, ForcePixel, ForceVertex
+							"range": 3.5, // Spot, Directional, Point, Rectangle, Disc
+							"flare": null
+						}
+					},
+					"Reference|HE_PlasmaTeeth_311/_barrel/_beam/BeamWeapon.m_BeamParticlesPrefab/": {
+						"UnityEngine.Transform": {
+							"localEulerAngles": {
+								"x": 0,
+								"y": 0,
+								"z": 0
+							},
+							"localPosition": {
+								"x": 0,
+								"y": 0,
+								"z": 0
+							},
+							"localScale": {
+								"x": 1,
+								"y": 1,
+								"z": 1
+							}
+						},
+						"UnityEngine.ParticleSystemRenderer": {
+							"renderMode": 0, // 0 : Billboard, 1 : Stretch, 2 : HorizontalBillboard, 3 : VerticalBillboard, 4 : Mesh, 5 : None
+							"normalDirection": 1,
+							"trailMaterial": "Reference|HE_PlasmaTeeth_311/_barrel/_beam/BeamWeapon.m_BeamParticlesPrefab/ParticleSystemRenderer.material.",
+							"sortMode": 0, // 0 : None, 1 : Distance, 2 : OldestInFront, 3 : YoungestInFront, 4 : Depth, 5 : DistanceReverse, 6 : DepthReverse
+							"sortingFudge": 0,
+							"minParticleSize": 0,
+							"maxParticleSize": 0.5,
+							"alignment": "View", // 0 : View, 1 : World, 2 : Local, 3 : Facing, 4 : Velocity
+							"allowRoll": true,
+							"pivot": {
+								"x": 0,
+								"y": 0,
+								"z": 0
+							},
+							"shadowBias": 0
+						},
+						"UnityEngine.ParticleSystem": {
+							"main": {
+								"duration": 5,
+								"loop": true,
+								"prewarm": false,
+								"startDelay": {
+									"mode": 0,
+									"constant": 0
+								},
+								"startLifetime": {
+									"mode": 0,
+									"constant": 1
+								},
+								"startSpeed": {
+									"mode": 0,
+									"constant": 50
+								},
+								"startSize3D": false,
+								"startSize": {
+									"mode": 0,
+									"constant": 0.1
+								},
+								"startRotation3D": false,
+								"startRotation": {
+									"mode": 0,
+									"constant": 0
+								},
+								"flipRotation": 0,
+								"startColor": {
+									"mode": 0,
+									"color": {
+										"r": 0,
+										"g": 0.05,
+										"b": 0.5,
+										"a": 1
+									}
+								},
+								"gravityModifier": {
+									"mode": 0,
+									"constant": 0
+								},
+								"simulationSpace": 1, // 0 : Local, 1 : World,
+								"simulationSpeed": 2,
+								"useUnscaledTime": false, // **Delta Time** / false : Scaled, true : Unscaled
+								"scalingMode": 1, // 0 : Hierarchy, 1 : Local, 2 : Shape
+								"playOnAwake": true,
+								"emitterVelocityMode": 1, // 0 : Transform, 1 : Rigidbody
+								"maxParticles": 50,
+								// NOT EXISTS **Auto Random Seed**
+								"stopAction": 0, // 0 : None, 1 : Disable, 2 : Destroy, 3 : Callback
+								"cullingMode": 0, // 0 : Automatic, 1 : PauseAndCatchup, 2 : Pause, 3 : AlwaysSimulate
+								"ringBufferMode": 0 // 0 : Disabled, 1 : PauseUntilReplaced, 2 : LoopUntilReplaced
+							},
+							"emission": {
+								"enabled": true,
+								"rateOverDistance": 0,
+								"rateOverTime": 50
+							},
+							"shape": {
+								"enabled": true,
+								"shapeType": "Box",
+								"angle": 0,
+								"radius": 1,
+								"donutRadius": 0.2, // Donut shape only
+								"radiusThickness": 1,
+								"arc": 360,
+								"arcMode": "Random", // Random, Loop, PingPong, BurstSpread
+								"arcSpread": 0,
+								// "arcSpeed": { // Use in arcMode is "Loop" or "PingPong"
+								//     "mode": 0,
+								//     "constant": 0
+								// },
+								//"length": 5, // Disable when ShapeType is "Cone".
+								// NOT EXISTS **Emit from**
+								// "texture": null,
+								// "textureClipChannel": "Alpha", // 0 : Red, 1 : Green, 2 : Blue, 3 : Alpha
+								// "textureClipThreshold": 0,
+								// "textureColorAffectsParticles": true,
+								// "textureAlphaAffectsParticles": true,
+								// "textureBilinearFiltering": false,
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0
+								},
+								"rotation": {
+									"x": 0,
+									"y": 0,
+									"z": 0
+								},
+								"scale": {
+									"x": 1,
+									"y": 1,
+									"z": 1
+								},
+								"alignToDirection": false,
+								"randomDirectionAmount": 0,
+								"sphericalDirectionAmount": 0,
+								"randomPositionAmount": 0,
+								// ----- "Box" -----
+								"boxThickness": { // NOT EXISTS IN UNITY
+									"x": 0,
+									"y": 0,
+									"z": 0
+								},
+								// ----- "Mesh" -----
+								"meshShapeType": "Vertex", // Vertex, Edge, Triangle
+								// NOT EXISTS **Mode**
+								"mesh": null,
+								// NOT EXISTS **Single Material**
+								"useMeshColors": true,
+								"normalOffset": 0,
+								// "useMeshMaterial": false, // NOT EXISTS IN UNITY
+								// "meshMaterialIndex": 0, // NOT EXISTS IN UNITY
+								// ----- "Mesh Renderer" -----
+								"meshRenderer": null,
+								// ----- "Skin Mesh Renderer" -----
+								"skinnedMeshRenderer": null,
+								// ----- "Sprite" or "Sprite Renderer" -----
+								// NOT EXISTS **Sprite**
+								// ----- "Edge" -----
+								"radiusMode": "Random", // Random, Loop, PingPong, BurstSpread
+								"radiusSpread": 1
+								// "radiusSpeed": null, // NOT EXISTS IN UNITY
+							},
+							"colorOverLifetime": {
+								"enabled": false
+							},
+							"velocityOverLifetime": {
+								"enabled": true,
+								"x": { // Linear X
+									"mode": 0,
+									"constant": 0
+								},
+								"y": { // Linear Y
+									"mode": 0,
+									"constant": 0
+								},
+								"z": { // Linear Z
+									"mode": 0,
+									"constant": 0
+								},
+								"space": 1,
+								"orbitalX": {
+									"mode": 0,
+									"constant": 0
+								},
+								"orbitalY": {
+									"mode": 0,
+									"constant": 0
+								},
+								"orbitalZ": {
+									"mode": 2,
+									"constantMin": -11,
+									"constantMax": 11
+								},
+								"orbitalOffsetX": {
+									"mode": 0,
+									"constant": 0
+								},
+								"orbitalOffsetY": {
+									"mode": 0,
+									"constant": 0
+								},
+								"orbitalOffsetZ": {
+									"mode": 0,
+									"constant": 0
+								},
+								"radial": {
+									"mode": 0,
+									"constant": 0
+								},
+								"speedModifier": {
+									"mode": 0,
+									"constant": 1
+								}
+							},
+							"limitVelocityOverLifetime": {
+								"enabled": false
+							},
+							"inheritVelocity": {
+								"enabled": false
+							},
+							"sizeOverLifetime": {
+								"enabled": false
+							},
+							"noise": {
+								"enabled": true,
+								"separateAxes": false,
+								"strength": {
+									"mode": 0,
+									"constant": 12
+								},
+								// "strengthX": {
+								//     "mode": 0,
+								//     "constant": 1
+								// },
+								// "strengthY": {
+								//     "mode": 0,
+								//     "constant": 1
+								// },
+								// "strengthZ": {
+								//     "mode": 0,
+								//     "constant": 1
+								// },
+								"frequency": 1,
+								"scrollSpeed": 0,
+								"damping": false,
+								"octaveCount": 1,
+								"octaveMultiplier": 0.5,
+								"octaveScale": 2,
+								"quality": "High", // 0 : Low, 1 : Medium, 2 : High
+								"remapEnabled": false,
+								"remap": { // Curve only
+									"mode": 1,
+									"constant": 1,
+									"curve": {
+										"keys": [
+											{
+												"time": 0,
+												"value": 1
+											},
+											{
+												"time": 1,
+												"value": 0
+											}
+										]
+									}
+								},
+								"remapX": { // Curve only
+									"mode": 1,
+									"constant": 1,
+									"curve": {
+										"keys": [
+											{
+												"time": 0,
+												"value": 1
+											},
+											{
+												"time": 1,
+												"value": 0
+											}
+										]
+									}
+								},
+								"remapY": { // Curve only
+									"mode": 1,
+									"constant": 1,
+									"curve": {
+										"keys": [
+											{
+												"time": 0,
+												"value": 1
+											},
+											{
+												"time": 1,
+												"value": 0
+											}
+										]
+									}
+								},
+								"remapZ": { // Curve only
+									"mode": 1,
+									"constant": 1,
+									"curve": {
+										"keys": [
+											{
+												"time": 0,
+												"value": 1
+											},
+											{
+												"time": 1,
+												"value": 0
+											}
+										]
+									}
+								},
+								"positionAmount": {
+									"mode": 0,
+									"constant": 0.5
+								},
+								"rotationAmount": {
+									"mode": 0,
+									"constant": 0
+								},
+								"sizeAmount": {
+									"mode": 1,
+									"curve": {
+										"keys": [
+											{
+												"time": 0,
+												"value": 0.2
+											},
+											{
+												"time": 1,
+												"value": 0
+											}
+										]
+									}
+								}
+							},
+							"trails": {
+								"enabled": true,
+								"mode": "PerParticle", // 0 : PerParticle, 1 : Ribbon
+								"ratio": 1,
+								"lifetime": {
+									"mode": 0,
+									"constant": 1
+								},
+								"minVertexDistance": 0.2,
+								"worldSpace": true,
+								"dieWithParticles": true,
+								"textureMode": "Stretch", // 0 : Stretch, 1 : Tile, 2 : DistributePerSegment, 3 : RepeatPerSegment
+								"sizeAffectsWidth": true,
+								"sizeAffectsLifetime": false,
+								"inheritParticleColor": true,
+								"colorOverLifetime": {
+									"mode": "Color",
+									"color": {
+										"r": 1,
+										"g": 1,
+										"b": 1,
+										"a": 1
+									}
+								},
+								"widthOverTrail": {
+									"mode": 0,
+									"constant": 5
+								},
+								"colorOverTrail": {
+									"mode": "Color",
+									"color": {
+										"r": 1,
+										"g": 1,
+										"b": 1,
+										"a": 1
+									}
+								},
+								"generateLightingData": false,
+								"shadowBias": 0.5,
+								// ----- "Ribbon" -----
+								//"ribbonCount": 3,
+								"splitSubEmitterRibbons": false,
+								"attachRibbonsToTransform": false
+							}
+						}
+					},
+					"Duplicate|HE_PlasmaTeeth_311/_barrel/_beam/BeamWeapon.m_BeamParticlesPrefab/": {
+						"UnityEngine.Transform": {
+							"localEulerAngles": {
+								"x": 0,
+								"y": 0,
+								"z": 0
+							},
+							"localPosition": {
+								"x": 0,
+								"y": 0,
+								"z": 0
+							},
+							"localScale": {
+								"x": 1,
+								"y": 1,
+								"z": 1
+							}
+						},
+						"UnityEngine.ParticleSystemRenderer": {
+							"renderMode": 0, // 0 : Billboard, 1 : Stretch, 2 : HorizontalBillboard, 3 : VerticalBillboard, 4 : Mesh, 5 : None
+							"normalDirection": 1,
+							"material": "Default-Particle",
+							"trailMaterial": "Default-Particle",
+							"sortMode": 0, // 0 : None, 1 : Distance, 2 : OldestInFront, 3 : YoungestInFront, 4 : Depth, 5 : DistanceReverse, 6 : DepthReverse
+							"sortingFudge": 0,
+							"minParticleSize": 0,
+							"maxParticleSize": 0.5,
+							"alignment": "View", // 0 : View, 1 : World, 2 : Local, 3 : Facing, 4 : Velocity
+							"allowRoll": true,
+							"pivot": {
+								"x": 0,
+								"y": 0,
+								"z": 0
+							},
+							"shadowBias": 0
+						},
+						"UnityEngine.ParticleSystem": {
+							"main": {
+								"duration": 5,
+								"loop": true,
+								"prewarm": false,
+								"startDelay": {
+									"mode": 0,
+									"constant": 0
+								},
+								"startLifetime": {
+									"mode": 0,
+									"constant": 1
+								},
+								"startSpeed": {
+									"mode": 0,
+									"constant": 50
+								},
+								"startSize3D": false,
+								"startSize": {
+									"mode": 0,
+									"constant": 0.1
+								},
+								"startRotation3D": false,
+								"startRotation": {
+									"mode": 0,
+									"constant": 0
+								},
+								"flipRotation": 0,
+								"startColor": {
+									"mode": 0,
+									"color": {
+										"r": 0,
+										"g": 0.05,
+										"b": 0.5,
+										"a": 1
+									}
+								},
+								"gravityModifier": {
+									"mode": 0,
+									"constant": 0
+								},
+								"simulationSpace": 1, // 0 : Local, 1 : World,
+								"simulationSpeed": 2,
+								"useUnscaledTime": false, // **Delta Time** / false : Scaled, true : Unscaled
+								"scalingMode": 1, // 0 : Hierarchy, 1 : Local, 2 : Shape
+								"playOnAwake": true,
+								"emitterVelocityMode": 1, // 0 : Transform, 1 : Rigidbody
+								"maxParticles": 50,
+								// NOT EXISTS **Auto Random Seed**
+								"stopAction": 0, // 0 : None, 1 : Disable, 2 : Destroy, 3 : Callback
+								"cullingMode": 0, // 0 : Automatic, 1 : PauseAndCatchup, 2 : Pause, 3 : AlwaysSimulate
+								"ringBufferMode": 0 // 0 : Disabled, 1 : PauseUntilReplaced, 2 : LoopUntilReplaced
+							},
+							"emission": {
+								"enabled": true,
+								"rateOverDistance": 0,
+								"rateOverTime": 50
+							},
+							"shape": {
+								"enabled": true,
+								"shapeType": "Box",
+								"angle": 0,
+								"radius": 1,
+								"donutRadius": 0.2, // Donut shape only
+								"radiusThickness": 1,
+								"arc": 360,
+								"arcMode": "Random", // Random, Loop, PingPong, BurstSpread
+								"arcSpread": 0,
+								// "arcSpeed": { // Use in arcMode is "Loop" or "PingPong"
+								//     "mode": 0,
+								//     "constant": 0
+								// },
+								//"length": 5, // Disable when ShapeType is "Cone".
+								// NOT EXISTS **Emit from**
+								// "texture": null,
+								// "textureClipChannel": "Alpha", // 0 : Red, 1 : Green, 2 : Blue, 3 : Alpha
+								// "textureClipThreshold": 0,
+								// "textureColorAffectsParticles": true,
+								// "textureAlphaAffectsParticles": true,
+								// "textureBilinearFiltering": false,
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0
+								},
+								"rotation": {
+									"x": 0,
+									"y": 0,
+									"z": 0
+								},
+								"scale": {
+									"x": 1,
+									"y": 1,
+									"z": 1
+								},
+								"alignToDirection": false,
+								"randomDirectionAmount": 0,
+								"sphericalDirectionAmount": 0,
+								"randomPositionAmount": 0,
+								// ----- "Box" -----
+								"boxThickness": { // NOT EXISTS IN UNITY
+									"x": 0,
+									"y": 0,
+									"z": 0
+								},
+								// ----- "Mesh" -----
+								"meshShapeType": "Vertex", // Vertex, Edge, Triangle
+								// NOT EXISTS **Mode**
+								"mesh": null,
+								// NOT EXISTS **Single Material**
+								"useMeshColors": true,
+								"normalOffset": 0,
+								// "useMeshMaterial": false, // NOT EXISTS IN UNITY
+								// "meshMaterialIndex": 0, // NOT EXISTS IN UNITY
+								// ----- "Mesh Renderer" -----
+								"meshRenderer": null,
+								// ----- "Skin Mesh Renderer" -----
+								"skinnedMeshRenderer": null,
+								// ----- "Sprite" or "Sprite Renderer" -----
+								// NOT EXISTS **Sprite**
+								// ----- "Edge" -----
+								"radiusMode": "Random", // Random, Loop, PingPong, BurstSpread
+								"radiusSpread": 1
+								// "radiusSpeed": null, // NOT EXISTS IN UNITY
+							},
+							"colorOverLifetime": {
+								"enabled": false
+							},
+							"velocityOverLifetime": {
+								"enabled": true,
+								"x": { // Linear X
+									"mode": 0,
+									"constant": 0
+								},
+								"y": { // Linear Y
+									"mode": 0,
+									"constant": 0
+								},
+								"z": { // Linear Z
+									"mode": 0,
+									"constant": 0
+								},
+								"space": 1,
+								"orbitalX": {
+									"mode": 0,
+									"constant": 0
+								},
+								"orbitalY": {
+									"mode": 0,
+									"constant": 0
+								},
+								"orbitalZ": {
+									"mode": 2,
+									"constantMin": -11,
+									"constantMax": 11
+								},
+								"orbitalOffsetX": {
+									"mode": 0,
+									"constant": 0
+								},
+								"orbitalOffsetY": {
+									"mode": 0,
+									"constant": 0
+								},
+								"orbitalOffsetZ": {
+									"mode": 0,
+									"constant": 0
+								},
+								"radial": {
+									"mode": 0,
+									"constant": 0
+								},
+								"speedModifier": {
+									"mode": 0,
+									"constant": 1
+								}
+							},
+							"limitVelocityOverLifetime": {
+								"enabled": false
+							},
+							"inheritVelocity": {
+								"enabled": false
+							},
+							"sizeOverLifetime": {
+								"enabled": false
+							},
+							"noise": {
+								"enabled": true,
+								"separateAxes": false,
+								"strength": {
+									"mode": 0,
+									"constant": 12
+								},
+								// "strengthX": {
+								//     "mode": 0,
+								//     "constant": 1
+								// },
+								// "strengthY": {
+								//     "mode": 0,
+								//     "constant": 1
+								// },
+								// "strengthZ": {
+								//     "mode": 0,
+								//     "constant": 1
+								// },
+								"frequency": 1,
+								"scrollSpeed": 0,
+								"damping": false,
+								"octaveCount": 1,
+								"octaveMultiplier": 0.5,
+								"octaveScale": 2,
+								"quality": "High", // 0 : Low, 1 : Medium, 2 : High
+								"remapEnabled": false,
+								"remap": { // Curve only
+									"mode": 1,
+									"constant": 1,
+									"curve": {
+										"keys": [
+											{
+												"time": 0,
+												"value": 1
+											},
+											{
+												"time": 1,
+												"value": 0
+											}
+										]
+									}
+								},
+								"remapX": { // Curve only
+									"mode": 1,
+									"constant": 1,
+									"curve": {
+										"keys": [
+											{
+												"time": 0,
+												"value": 1
+											},
+											{
+												"time": 1,
+												"value": 0
+											}
+										]
+									}
+								},
+								"remapY": { // Curve only
+									"mode": 1,
+									"constant": 1,
+									"curve": {
+										"keys": [
+											{
+												"time": 0,
+												"value": 1
+											},
+											{
+												"time": 1,
+												"value": 0
+											}
+										]
+									}
+								},
+								"remapZ": { // Curve only
+									"mode": 1,
+									"constant": 1,
+									"curve": {
+										"keys": [
+											{
+												"time": 0,
+												"value": 1
+											},
+											{
+												"time": 1,
+												"value": 0
+											}
+										]
+									}
+								},
+								"positionAmount": {
+									"mode": 0,
+									"constant": 0.5
+								},
+								"rotationAmount": {
+									"mode": 0,
+									"constant": 0
+								},
+								"sizeAmount": {
+									"mode": 1,
+									"curve": {
+										"keys": [
+											{
+												"time": 0,
+												"value": 0.2
+											},
+											{
+												"time": 1,
+												"value": 0
+											}
+										]
+									}
+								}
+							},
+							"trails": {
+								"enabled": true,
+								"mode": "PerParticle", // 0 : PerParticle, 1 : Ribbon
+								"ratio": 1,
+								"lifetime": {
+									"mode": 0,
+									"constant": 1
+								},
+								"minVertexDistance": 0.2,
+								"worldSpace": true,
+								"dieWithParticles": true,
+								"textureMode": "Stretch", // 0 : Stretch, 1 : Tile, 2 : DistributePerSegment, 3 : RepeatPerSegment
+								"sizeAffectsWidth": true,
+								"sizeAffectsLifetime": false,
+								"inheritParticleColor": true,
+								"colorOverLifetime": {
+									"mode": "Color",
+									"color": {
+										"r": 1,
+										"g": 1,
+										"b": 1,
+										"a": 1
+									}
+								},
+								"widthOverTrail": {
+									"mode": 0,
+									"constant": 5
+								},
+								"colorOverTrail": {
+									"mode": "Color",
+									"color": {
+										"r": 1,
+										"g": 1,
+										"b": 1,
+										"a": 1
+									}
+								},
+								"generateLightingData": false,
+								"shadowBias": 0.5,
+								// ----- "Ribbon" -----
+								//"ribbonCount": 3,
+								"splitSubEmitterRibbons": false,
+								"attachRibbonsToTransform": false
+							}
+						}
+					},
+					"Projectile": {
+						"m_LifeTime": 2,
+						"m_DeathDelay": 0.36,
+						"m_ExplodeAfterLifetime": false,
+						"m_ExplodeOnTerrain": true,
+						"m_IgnoreCollisionWithBarrel": true,
+						"m_StickOnContact": false,
+						"m_ExplodeOnStick": false,
+						"m_HideProjectileOnStick": false,
+						"m_SingleImpact": true,
+						"m_CanHaveGravity": false,
+						"m_ImpactSFXType": "Laser",
+						"Instantiate|m_Explosion": {
+							"Explosion": {
+								"m_EffectRadius": 30,
+								"m_EffectRadiusMaxStrength": 22.5,
+								"m_MaxDamageStrength": 20000,
+								"m_MaxImpulseStrength": 100,
+								"m_DamageType": "Energy",
+								"m_ExplosionSize": 0, // This is an enum with values 0 1 and 2 for SFX (Not actual size! that would be RAIDUS)
+								"m_ExplosionType": "Fuel", // What the explosion looks like
+								"m_Once": true
+							},
+							"GameObject|Point light": {
+								"UnityEngine.Transform": {
+									"localPosition": {
+										"x": 0,
+										"y": 0,
+										"z": 0
+									},
+									"localScale": {
+										"x": 1,
+										"y": 1,
+										"z": 1
+									}
+								},
+								"UnityEngine.Light": {
+									"cookieSize": 4,
+									"spotAngle": 360,
+									"color": {
+										"r": 1,
+										"g": 0.1,
+										"b": 0,
+										"a": 1
+									},
+									"colorTemperature": 6570,
+									"intensity": 150,
+									"bounceIntensity": 1,
+									"shadowCustomResolution": -1,
+									"shadowBias": 0.5,
+									"shadowNormalBias": 1,
+									"shadowNearPlane": 0.2,
+									"renderMode": "Auto",
+									"type": "point", // Auto, ForcePixel, ForceVertex
+									"range": 1.75, // Spot, Directional, Point, Rectangle, Disc
+									"flare": null
+								},
+								"FadeInOutLight": {
+									"StartDelay": 0,
+									"FadeInSpeed": 0.05,
+									"FadeOutDelay": 0.1,
+									"FadeOutSpeed": 0.5,
+									"FadeOutAfterCollision": false,
+									"UseHideStatus": false
+								}
+							},
+							"Reference|VEN_Cab_111.ModuleDamage.deathExplosion/FX_Explosion_Fire": {
+								"UnityEngine.ParticleSystem": {
+									"main": {
+										"duration": 2,
+										"startSize": {
+											"mode": 0,
+											"constant": 4
+										},
+										"startSpeed": {
+											"mode": 0,
+											"constant": 0
+										},
+										"startColor": {
+											"mode": 0,
+											"color": {
+												"r": 1,
+												"g": 0.1,
+												"b": 0,
+												"a": 1
+											}
+										},
+										"simulationSpeed": 0.45
+									}
+								}
+							},
+							"GameObject|Sparks": {
+								"UnityEngine.ParticleSystem": {
+									"main": {
+										"startColor": {
+											"mode": 0,
+											"color": {
+												"r": 1,
+												"g": 1,
+												"b": 1,
+												"a": 0
+											}
+										},
+										"simulationSpace": 0,
+										"simulationSpeed": 1,
+										"maxParticles": 1
+									}
+								}
+							},
+							// "GameObject|ExplosionBright": null,
+							"GameObject|ExplosionBright": {
+								"UnityEngine.ParticleSystem": {
+									"main": {
+										"duration": 1,
+										// "loop": true,
+										"startLifetime": {
+											"mode": 0,
+											"constant": 2
+										},
+										"startSpeed": {
+											"mode": 0,
+											"constant": 75
+										},
+										"startSize": {
+											"mode": 0,
+											"constant": 100
+										},
+										"startColor": {
+											"mode": 0,
+											"color": {
+												"r": 0.01,
+												"g": 0.05,
+												"b": 0.5,
+												"a": 0.8
+											}
+										},
+										"maxParticles": 750
+									},
+									"emission": {
+										"enabled": true,
+										"rateOverTime": {
+											"mode": "Constant",
+											"constant": 530 //0.2
+										},
+										// "rateOverTimeMultiplier": 2650
+									},
+									"velocityOverLifetime": {
+										"enabled": false
+									}
+								}
+							},
+							// "GameObject|ExplosionSmoke": null,
+							"GameObject|ExplosionSmoke": {
+								"UnityEngine.ParticleSystemRenderer": {
+									"renderMode": "Mesh",
+									"mesh": "Sphere",
+									"material": {
+										"shader": "Legacy Shaders/Particles/Additive",
+										"mainTexture": "Default-Particle",
+										"shaderKeywords": [
+											"_ALBEDO",
+											"_EMISSION",
+											"_NORMALMAP"
+										],
+										"mainTextureOffset": {
+											"x": 0,
+											"y": 0
+										},
+										"mainTextureScale": {
+											"x": 1,
+											"y": 1
+										},
+										"globalIlluminationFlags": 1,
+										"color": {
+											"r": 0.9,
+											"g": 0.9,
+											"b": 1,
+											"a": 0.75
+										}
+									}
+								},
+								"UnityEngine.ParticleSystem": {
+									"main": {
+										"duration": 1,
+										// "loop": true,
+										"startLifetime": {
+											"mode": 0,
+											"constant": 2
+										},
+										"startSpeed": {
+											"mode": 0,
+											"constant": 0
+										},
+										"startSize": {
+											"mode": 0,
+											"constant": 90
+										},
+										"startRotation": {
+											"mode": 3,
+											"constantMin": 0,
+											"constantMax": 360
+										},
+										"startColor": {
+											"mode": 0,
+											"color": {
+												"r": 0.1,
+												"g": 0.1,
+												"b": 0.1,
+												"a": 0.85
+											}
+										},
+										"maxParticles": 100
+									},
+									"emission": {
+										"enabled": true,
+										"rateOverTime": {
+											"mode": "Constant",
+											"constant": 10
+										}
+									},
+									"velocityOverLifetime": {
+										"enabled": false
+									},
+									"colorOverLifetime": {
+										"enabled": true,
+										"color": {
+											"mode": 1,
+											"gradient": {
+												"alphaKeys": [
+													{
+														"time": 0,
+														"alpha": 1
+													},
+													{
+														"time": 1,
+														"alpha": 1
+													}
+												],
+												"colorKeys": [
+													{
+														"time": 0,
+														"color": {
+															"r": 1,
+															"g": 1,
+															"b": 1
+														}
+													},
+													{
+														"time": 1,
+														"color": {
+															"r": 0,
+															"g": 0,
+															"b": 0
+														}
+													}
+												],
+												"mode": 0 // 0 : Blend, 1 : Fixed
+											}
+										}
+									},
+									"sizeOverLifetime": {
+										"enabled": false
+									}
+								}
+							},
+							// "GameObject|ExplosionDark": null,
+							"GameObject|ExplosionDark": {
+								"UnityEngine.ParticleSystemRenderer": {
+									"renderMode": "Mesh",
+									"mesh": "Sphere",
+									"material": {
+										"shader": "Legacy Shaders/Particles/Additive",
+										"mainTexture": "Default-Particle",
+										"shaderKeywords": [
+											"_ALBEDO",
+											"_EMISSION",
+											"_NORMALMAP"
+										],
+										"mainTextureOffset": {
+											"x": 0,
+											"y": 0
+										},
+										"mainTextureScale": {
+											"x": 1,
+											"y": 1
+										},
+										"globalIlluminationFlags": 1,
+										"color": {
+											"r": 0.9,
+											"g": 0.9,
+											"b": 1,
+											"a": 0.75
+										}
+									}
+								},
+								"UnityEngine.ParticleSystem": {
+									"main": {
+										"duration": 1,
+										// "loop": true,
+										"startLifetime": {
+											"mode": 0,
+											"constant": 2
+										},
+										"startSpeed": {
+											"mode": 0,
+											"constant": 0
+										},
+										"startSize": {
+											"mode": 0,
+											"constant": 80
+										},
+										"startRotation": {
+											"mode": 3,
+											"constantMin": 0,
+											"constantMax": 360
+										},
+										"startColor": {
+											"mode": 0,
+											"color": {
+												"r": 0.05,
+												"g": 0,
+												"b": 0.75,
+												"a": 0.45
+											}
+										},
+										"maxParticles": 100
+									},
+									"emission": {
+										"enabled": true,
+										"rateOverTime": {
+											"mode": "Constant",
+											"constant": 10
+										}
+									},
+									"velocityOverLifetime": {
+										"enabled": false
+									},
+									"colorOverLifetime": {
+										"enabled": true,
+										"color": {
+											"mode": 1,
+											"gradient": {
+												"alphaKeys": [
+													{
+														"time": 0,
+														"alpha": 1
+													},
+													{
+														"time": 1,
+														"alpha": 1
+													}
+												],
+												"colorKeys": [
+													{
+														"time": 0,
+														"color": {
+															"r": 1,
+															"g": 1,
+															"b": 1
+														}
+													},
+													{
+														"time": 1,
+														"color": {
+															"r": 0,
+															"g": 0,
+															"b": 0
+														}
+													}
+												],
+												"mode": 0 // 0 : Blend, 1 : Fixed
+											}
+										}
+									},
+									"sizeOverLifetime": {
+										"enabled": false
+									}
+								}
+							}
+						}
+					},
+					"RandomAdditions.OHKOProjectile": {
+						"InstaKill": true
+					},
+					"TrailProjectile": {},
+					"SeekingProjectile": {
+						"m_TargetingType": "RandomBlockOnVehicle", // Where we head to when locked onto a target. 0 : CenterOfMass, 1 : BestAimCabOrCentre, 2 : RandomBlockOnVehicle
+						"m_ApplyRotationTowardsTarget": true, // Will it visually point at the target?
+						"m_UpdateVisibleInterval": 0.1,
+						"m_ActivationDelay": 0, // How long before we aim at the target?
+						"m_VisionRange": 300, // How far can we see targets?
+						"m_VisionConeAngle": 180, // How wide can we see targets?
+						"m_TurnSpeed": 10 // How strong the turn is towards the enemy
+					}
+				}
+			},
+			"ModuleCircuitNode": {
+				"ChargeInPoints": [
+					// Bottom
+					{
+						"x": 0,
+						"y": -0.5,
+						"z": 0
+					},
+					{
+						"x": 0,
+						"y": -0.5,
+						"z": 1
+					},
+					{
+						"x": 0,
+						"y": -0.5,
+						"z": 2
+					},
+					// Back
+					{
+						"x": 0,
+						"y": 0,
+						"z": -0.5
+					}
+				]
+			},
+			// "ModuleEnergy": {
+			// 	"m_Priority": 10,
+			// 	"m_OutputPerSecond": 0,
+			// 	"m_OutputEnergyType": 0,
+			// 	"m_OutputConditions": 3,
+			// 	"m_SequentialPowerUp": false,
+			// 	"m_PowerUpDelay": 0,
+			// 	"m_GeneratingSFXType": 0
+			// },
+			// "ModuleEnergyStore": {
+			// 	"m_EnergyType": 0,
+			// 	"m_Capacity": 0,
+			// 	"m_ProvideUnlimitedCharge": false,
+			// 	"m_AcceptRemoteCharge": false,
+			// 	"m_ShowWarningWhenLeft": 0.1,
+			// 	"m_ShowWarning": false
+			// },
+			"ModuleConsumeEnergyToShell": {
+				"EnergyCost": 430000
+			},
+			// "ParticleManager.ModuleParticleManager": {
+			// 	"Input": [
+			// 		{
+			// 			"m_system": "ChargeParticlesOffset/p_ChargeParticles/ParticleSystem.",
+			// 			"value": 10,
+			// 			"type": "BarrelCharge"
+			// 			// Attach = 0,
+			// 			// Anchor = 1,
+			// 			// WeaponCharge = 2,
+			// 			// BarrelCharge = 3,
+			// 			// WeaponFiring = 4,
+			// 			// None = 6
+			// 		}
+			// 	]
+			// }
+		}
+	}
+}
