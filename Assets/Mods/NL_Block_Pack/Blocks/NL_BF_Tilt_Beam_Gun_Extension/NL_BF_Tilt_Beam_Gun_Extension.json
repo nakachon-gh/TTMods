@@ -230,7 +230,7 @@
 				"m_AoEDamageBlockPercent": 0.1
 			},
 			"ModuleDamage": {
-				"m_DamageDetachFragility": 1
+				"m_DamageDetachFragility": 0
 			},
 			"ModuleWeapon": {
 				"m_ShotCooldown": 2,
